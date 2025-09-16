@@ -1,0 +1,2 @@
+# Dilnura
+Shaxsiy malumotlarim
