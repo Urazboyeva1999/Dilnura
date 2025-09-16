@@ -1,0 +1,208 @@
+Dildora O‘razboyeva, [16.09.2025 15:05]
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>O'razbayeva Dilnura — Shaxsiy sayt</title>
+  <style>
+    :root{
+      --primary:#6a11cb;
+      --accent:#2575fc;
+      --muted:#6b7280;
+      --bg:#f6f8fb;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg); color:#111; -webkit-font-smoothing:antialiased;
+    }
+
+    /* Header */
+    .hero{
+      background: linear-gradient(135deg,var(--primary),var(--accent));
+      color:white;
+      padding:56px 18px;
+      text-align:center;
+    }
+    .hero .avatar{
+      width:150px; height:150px; border-radius:50%;
+      margin:0 auto 14px; overflow:hidden; border:4px solid rgba(255,255,255,0.18);
+      box-shadow:0 8px 30px rgba(0,0,0,0.18);
+    }
+    .hero .avatar img{width:100%; height:100%; object-fit:cover}
+    .hero h1{margin:6px 0 6px; font-size:28px; letter-spacing:0.2px}
+    .hero p.lead{margin:0; opacity:0.95}
+
+    /* Layout */
+    .container{max-width:1000px; margin:-36px auto 48px; padding:0 18px}
+    .card{
+      background:var(--card); border-radius:14px; padding:20px; box-shadow:0 8px 28px rgba(12,20,40,0.06);
+      margin-bottom:20px;
+    }
+    .grid{display:grid; grid-template-columns:1fr 320px; gap:18px}
+    @media(max-width:880px){ .grid{grid-template-columns:1fr} .container{margin-top:8px} }
+
+    h2{color:var(--accent); margin:0 0 12px}
+    p{margin:0 0 10px; color:var(--muted)}
+
+    /* Info list */
+    .info-list{list-style:none; padding:0; margin:0}
+    .info-list li{padding:8px 0; border-bottom:1px dashed #eef2ff; color:#222}
+    .info-list li b{display:inline-block; width:150px; color:var(--primary)}
+
+    /* Education */
+    .edu li{margin-bottom:8px}
+
+    /* Contacts */
+    .contacts a{display:inline-block; margin-right:10px; margin-bottom:8px; text-decoration:none;
+      background:linear-gradient(90deg,var(--primary),var(--accent)); color:white; padding:8px 12px;
+      border-radius:8px; box-shadow:0 6px 18px rgba(37,117,252,0.12); font-weight:600;}
+    .contacts a.small{background:#f3f5ff; color:var(--accent); box-shadow:none; padding:6px 10px; font-weight:600}
+
+    /* Gallery */
+    .gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-top:10px}
+    .gallery img{width:100%; height:140px; object-fit:cover; border-radius:10px; box-shadow:0 6px 18px rgba(12,20,40,0.06); transition:transform .25s}
+    .gallery img:hover{transform:scale(1.03)}
+
+    /* Upload */
+    .uploader{display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+    input[type=file]{padding:8px}
+    button{background:var(--accent); color:white; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600}
+    button.secondary{background:#eef3ff; color:var(--accent)}
+
+    footer{max-width:1000px; margin:18px auto; text-align:center; color:var(--muted); font-size:14px}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <section class="hero">
+    <div class="avatar" id="avatarWrap">
+      <!-- images/avatar.jpg faylini images papkasiga qo'ying yoki pastdagi input orqali o'zgartiring -->
+      <img id="avatarImg" src="images/avatar.jpg" alt="Dilnura rasm" onerror="this.src='https://via.placeholder.com/300x300?text=Rasm'">
+    </div>
+    <h1>O'razbayeva Dilnura Yunusboy Qizi</h1>
+    <p class="lead">Bu saytda men o'zim haqimdagi ma'lumotlarni yozaman. Bu ma'lumotlar faqat menga tegishli. Marhamat — men bilan tanishing.</p>
+  </section>
+
+  <main class="container">
+    <div class="grid">
+      <!-- Left column (asosiy) -->
+      <div>
+        <div class="card">
+          <h2>Shaxsiy ma'lumotlar</h2>
+
+Dildora O‘razboyeva, [16.09.2025 15:05]
+<ul class="info-list">
+            <li><b>Ism-sharifim:</b> O'razbayeva Dilnura</li>
+            <li><b>Tug'ilgan shahrim:</b> Xorazm viloyati, Qo'shko'pir tumani, Yangilik qishlog'i, Mast mahallasi</li>
+            <li><b>Tug'ilgan yil:</b> 22.06.2005</li>
+            <li><b>Millatim:</b> O'zbek</li>
+            <li><b>Turar joy:</b> Xorazm viloyati, Qo'shko'pir tumani, Yangilik qishlog'i, Mast mahallasi, 20-uy</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Ta'lim</h2>
+          <ul class="edu">
+            <li><strong>2015 — 2023:</strong> Az-Zamahshariy nomli 5-son umumta'lim maktabi (tamomlagan)</li>
+            <li><strong>2023:</strong> Urganch Davlat Universitetiga talabalikka tavsiya etilganman</li>
+            <li><strong>Hozir:</strong> Ushbu universitetda 3-kurs talabasiman</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Qiziqishlar va xo'bbilar</h2>
+          <ul>
+            <li>🚗 Mashina haydashga qiziqaman — hozirda prava olish kursida o'qiyapman</li>
+            <li>📚 Badiiy asarlar o'qib turaman</li>
+            <li>💫 Xo'bim: o'zim yoqtirgan ishlarimni qilish</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Rasmlar galereyasi</h2>
+          <p style="color:var(--muted)">Galereyaga rasmlar qo'shish uchun quyidagi tugmalar orqali fayl tanlang.</p>
+
+          <div class="uploader">
+            <input id="fileInput" type="file" accept="image/*" multiple>
+            <button id="addBtn">Galereyaga qo'shish</button>
+            <button id="setAvatarBtn" class="secondary">Profil rasmini o'zgartirish</button>
+          </div>
+
+          <div class="gallery" id="gallery"></div>
+        </div>
+      </div>
+
+      <!-- Right column (yonbar) -->
+      <aside>
+        <div class="card">
+          <h2>Men bilan bog'lanish</h2>
+          <div style="margin:8px 0 12px; color:var(--muted)">Telefon va ijtimoiy tarmoqlar orqali bog'lanishingiz mumkin.</div>
+          <ul class="info-list contact-info" style="border:none">
+            <li><b>Telefon:</b> <a href="tel:+998947841524" style="color:inherit; text-decoration:none">+998 94 784 15 24</a></li>
+            <li><b>Instagram:</b> <a href="https://instagram.com/orazbayeva.d_" target="_blank" rel="noopener noreferrer">@orazbayeva.d_</a></li>
+            <li><b>Telegram:</b> <a href="https://t.me/Yunusboyevna_d" target="_blank" rel="noopener noreferrer">@Yunusboyevna_d</a></li>
+            <li><b>WhatsApp:</b> <a href="https://wa.me/998947841524" target="_blank" rel="noopener noreferrer">+998 94 784 15 24</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Qisqacha</h2>
+          <p style="color:var(--muted)">Men hayotga faollik bilan qarayman, yangi mahoratlarni o'rganishni yaxshi ko'raman. Agar qo'shimcha ma'lumot kerak bo'lsa, yuqoridagi kontaktlarga yozing.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> O'razbayeva Dilnura — Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <script>
+    // Yilni avtomatik qo'yish
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Galereyaga rasmlarni qo'shish va profil rasmni o'zgartirish (faqat brauzer xotirasida)
+    const fileInput = document.getElementById('fileInput');
+    const addBtn = document.getElementById('addBtn');
+    const setAvatarBtn = document.getElementById('setAvatarBtn');
+    const gallery = document.getElementById('gallery');
+    const avatarImg = document.getElementById('avatarImg');
+
+    // Fayllarni qo'shish
+    addBtn.addEventListener('click', () => {
+      const files = fileInput.files;
+      if (!files || files.length === 0) { alert('Iltimos, rasmlarni tanlang.'); return; }
+      Array.from(files).forEach(file => {
+
+Dildora O‘razboyeva, [16.09.2025 15:05]
+if (!file.type.startsWith('image/')) return;
+        const reader = new FileReader();
+        reader.onload = e => {
+          const img = document.createElement('img');
+          img.src = e.target.result;
+          img.alt = file.name;
+          gallery.prepend(img);
+        };
+        reader.readAsDataURL(file);
+      });
+      fileInput.value = ''; // tozalash
+    });
+
+    // Tanlangan rasmni profil rasmi sifatida o'rnatish (faqat agar bitta rasm tanlangan bo'lsa)
+    setAvatarBtn.addEventListener('click', () => {
+      const files = fileInput.files;
+      if (!files || files.length === 0) { alert('Profil rasm uchun bitta rasm tanlang.'); return; }
+      const file = files[0];
+      if (!file.type.startsWith('image/')) { alert('Iltimos, rasm faylini tanlang.'); return; }
+      const reader = new FileReader();
+      reader.onload = e => { avatarImg.src = e.target.result; };
+      reader.readAsDataURL(file);
+      fileInput.value = '';
+    });
+  </script>
+</body>
+</html>
